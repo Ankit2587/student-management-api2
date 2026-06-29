@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Management System</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🎓 Student Management Dashboard</h1>
+
+    <div class="stats">
+
+        <div class="card">
+            <h2 id="totalStudents">0</h2>
+            <p>Total Students</p>
+        </div>
+
+        <div class="card">
+            <h2 id="activeStudents">0</h2>
+            <p>Active Students</p>
+        </div>
+
+    </div>
+
+    <div class="toolbar">
+
+        <input
+        type="text"
+        id="searchInput"
+        placeholder="Search Student">
+
+        <button onclick="searchStudent()">
+            Search
+        </button>
+
+        <button onclick="loadStudents()">
+            Refresh
+        </button>
+
+    </div>
+
+    <div class="form-container">
+
+        <input id="name" placeholder="Name">
+
+<input id="email" type="email" placeholder="Email">
+
+<input id="age" type="number" placeholder="Age">
+
+<input id="course" placeholder="Course">
+
+<input id="city" placeholder="City">
+
+<select id="status">
+    <option value="Active">Active</option>
+    <option value="Inactive">Inactive</option>
+</select>
+
+        <button onclick="addStudent()">
+            Add Student
+        </button>
+
+    </div>
+
+    <table>
+
+        <thead>
+
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Course</th>
+                <th>City</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+
+        </thead>
+
+        <tbody id="studentTable"></tbody>
+
+    </table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
